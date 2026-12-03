@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.flashtimer/mcp",
+  "title": "flashtimer",
+  "description": "Create, edit and place live email countdown timers from Claude, ChatGPT and other MCP clients.",
+  "version": "1.0.0",
+  "websiteUrl": "https://flashtimer.com/developers#mcp",
+  "repository": {
+    "url": "https://github.com/bytetwobit/flashtimer-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://flashtimer.com/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.flashtimer.com/mcp"
+    }
+  ]
+}
