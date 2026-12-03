@@ -82,6 +82,7 @@ Create an API token in flashtimer under **Settings → API Tokens** and pass it 
 | `archive_timer` / `restore_timer` | Hide a timer from the active list, or bring it back |
 | `delete_timer` | Delete a timer for good (its image stops rendering in sent emails) |
 | `create_send_link` | Create the image URL for one send of a start-on-send timer |
+| `preview_timer_draft` | Show a timer with unsaved changes, saving nothing. Used by the interactive timer card in clients that support MCP Apps; the assistant itself does not call it |
 
 **Store promotions** (Shopify, WooCommerce, BigCommerce, PrestaShop, Magento, Squarespace)
 
