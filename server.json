@@ -7,13 +7,16 @@
   "websiteUrl": "https://flashtimer.com/developers#mcp",
   "repository": {
     "url": "https://github.com/bytetwobit/flashtimer-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1481791224"
   },
   "icons": [
     {
       "src": "https://flashtimer.com/android-chrome-512x512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [
