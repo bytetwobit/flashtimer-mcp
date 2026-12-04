@@ -135,7 +135,7 @@ The server only shows the tools your plan and token scopes allow.
 
 ## Links
 
-- Documentation: https://flashtimer.com/developers#mcp
+- Documentation: https://flashtimer.com/mcp (API reference: https://flashtimer.com/developers#mcp)
 - Guide for marketing teams: https://flashtimer.com/integrations/ai
 - Pricing: https://flashtimer.com/pricing
 - Privacy policy: https://flashtimer.com/privacy-policy

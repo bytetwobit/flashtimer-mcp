@@ -3,8 +3,8 @@
   "name": "com.flashtimer/mcp",
   "title": "flashtimer",
   "description": "Create, edit and place live email countdown timers from Claude, ChatGPT and other MCP clients.",
-  "version": "1.0.0",
-  "websiteUrl": "https://flashtimer.com/developers#mcp",
+  "version": "1.0.1",
+  "websiteUrl": "https://flashtimer.com/mcp",
   "repository": {
     "url": "https://github.com/bytetwobit/flashtimer-mcp",
     "source": "github",
